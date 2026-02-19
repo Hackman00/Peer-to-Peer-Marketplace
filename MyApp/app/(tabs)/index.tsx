@@ -1,9 +1,16 @@
-import {Text, View, Image} from "react-native"
+import {Text, View, Image, StyleSheet, Button} from "react-native"
 import {marketplaceItems} from "@/data/db"
 import {MarketplaceItem} from "@/types/Mtype"
+import {useRouter} from "expo-router"
+
 export default function Index () {
+const router = useRouter();
+
+const ButtonPressed = () => {
+router.push("/screen2");
 
 
+}
   return (
     <View>
       {
@@ -18,7 +25,7 @@ export default function Index () {
   source={{ uri: i.image }}
   style={{ width: 150, height: 150 }}
 />
-              
+          <Button title = "Browse" onPress= {ButtonPressed}/>    
             </View>
           )
         })
@@ -26,3 +33,9 @@ export default function Index () {
     </View>
   )
 }
+
+const Styles = StyleSheet.create({
+  tabView:{
+
+  }
+})
