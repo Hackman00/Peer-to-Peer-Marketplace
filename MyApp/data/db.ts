@@ -12,7 +12,7 @@ export const marketplaceItems: MarketplaceItem[] = [
     condition: "Used",
     location: "New York",
     sellerName: "John Doe",
-    postedAt: "2026-02-15T10:30:00Z",
+    postedAt: "Browse Products",
     isAvailable: true,
   },
   {
@@ -26,7 +26,7 @@ export const marketplaceItems: MarketplaceItem[] = [
     condition: "Used",
     location: "California",
     sellerName: "Emily Smith",
-    postedAt: "2026-02-17T08:15:00Z",
+    postedAt: "Browse Products",
     isAvailable: true,
   },
   {
@@ -40,7 +40,7 @@ export const marketplaceItems: MarketplaceItem[] = [
     condition: "New",
     location: "Texas",
     sellerName: "Michael Brown",
-    postedAt: "2026-02-18T14:45:00Z",
+    postedAt: "Browse Products",
     isAvailable: false,
   },
 ];
